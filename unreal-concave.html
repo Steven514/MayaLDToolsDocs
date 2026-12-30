@@ -86,6 +86,7 @@ nav .links > a[aria-current] { color: var(--accent); font-weight: 600; }
 figure.shot video { display: block; max-width: 100%; height: auto; border: 1px solid var(--line); border-radius: 6px; }
 .eq { font-family: var(--f-mono); font-size: 14px; background: var(--code-bg); border-radius: 4px; padding: 7px 10px; margin: 6px 0 8px; max-width: 72ch; overflow-x: auto; white-space: nowrap; }
 img.ic { vertical-align: middle; margin: 0 6px; border-radius: 4px; }
+ol.steps > li .note { margin: 10px 0 2px; }
 </style>
 </head>
 <body>
@@ -165,13 +166,13 @@ img.ic { vertical-align: middle; margin: 0 6px; border-radius: 4px; }
   <div class="note"><b>Warning:</b> The collision Unreal generates this way is more expensive than collisions created in Maya. Do not use it in place of UCX objects for convex shapes.</div>
   <ol class="steps">
     <li><a href="unreal-import.html">Import</a> the mesh the same way as any static mesh.</li>
-    <li>Double click the imported static mesh in Unreal.</li>
-    <li>Click <b>Complex Collision</b> to preview the collision Unreal generates. This only displays it.</li>
-    <li>Change <code>Collision Complexity</code> to <code>Use Complex Collision As Simple</code>.</li>
+    <li>Double click the imported static mesh in Unreal.
+      <figure class="shot"><img src="images/image26.png" alt="Imported spline static mesh in the Content Browser" width="315"></figure></li>
+    <li>Click <b>Complex Collision</b> to preview the collision Unreal generates. This only displays it.
+      <figure class="shot"><img src="images/image30.png" alt="Complex Collision preview on the static mesh" width="583"></figure></li>
+    <li>Change <code>Collision Complexity</code> to <code>Use Complex Collision As Simple</code>.
+      <figure class="shot"><img src="images/image2.png" alt="Collision Complexity set to Use Complex Collision As Simple" width="729"></figure></li>
   </ol>
-  <figure class="shot"><img src="images/image26.png" alt="Imported spline static mesh in the Content Browser" width="315"></figure>
-  <figure class="shot"><img src="images/image30.png" alt="Complex Collision preview on the static mesh" width="583"></figure>
-  <figure class="shot"><img src="images/image2.png" alt="Collision Complexity set to Use Complex Collision As Simple" width="729"></figure>
 </section>
 
 </main>

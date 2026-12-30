@@ -86,6 +86,7 @@ nav .links > a[aria-current] { color: var(--accent); font-weight: 600; }
 figure.shot video { display: block; max-width: 100%; height: auto; border: 1px solid var(--line); border-radius: 6px; }
 .eq { font-family: var(--f-mono); font-size: 14px; background: var(--code-bg); border-radius: 4px; padding: 7px 10px; margin: 6px 0 8px; max-width: 72ch; overflow-x: auto; white-space: nowrap; }
 img.ic { vertical-align: middle; margin: 0 6px; border-radius: 4px; }
+ol.steps > li .note { margin: 10px 0 2px; }
 </style>
 </head>
 <body>
@@ -159,11 +160,14 @@ img.ic { vertical-align: middle; margin: 0 6px; border-radius: 4px; }
   <h2>Step snapping</h2>
   <ol class="steps">
     <li>Double click the <b>Move Tool</b> to open <b>Tool Settings</b>.</li>
-    <li>Set the snap to <code>Closest Point</code>.</li>
-    <li>Set <code>Step Snap</code> to <code>Relative</code>.</li>
-    <li>Set the <code>Step Snap</code> value to <code>100</code>.</li>
+    <li>Set the settings:
+      <ul>
+        <li>Set the snap to <code>Closest Point</code>.</li>
+        <li>Set <code>Step Snap</code> to <code>Relative</code>.</li>
+        <li>Set the <code>Step Snap</code> value to <code>100</code>.</li>
+      </ul>
+      <figure class="shot"><img src="images/image34.png" alt="Move Tool settings with Step Snap set to Relative and 100" width="457"></figure></li>
   </ol>
-  <figure class="shot"><img src="images/image34.png" alt="Move Tool settings with Step Snap set to Relative and 100" width="457"></figure>
   <div class="note"><b>Note:</b> Hold <b>J</b> before moving to temporarily turn off Step Snap.</div>
 </section>
 

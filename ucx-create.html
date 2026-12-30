@@ -86,6 +86,7 @@ nav .links > a[aria-current] { color: var(--accent); font-weight: 600; }
 figure.shot video { display: block; max-width: 100%; height: auto; border: 1px solid var(--line); border-radius: 6px; }
 .eq { font-family: var(--f-mono); font-size: 14px; background: var(--code-bg); border-radius: 4px; padding: 7px 10px; margin: 6px 0 8px; max-width: 72ch; overflow-x: auto; white-space: nowrap; }
 img.ic { vertical-align: middle; margin: 0 6px; border-radius: 4px; }
+ol.steps > li .note { margin: 10px 0 2px; }
 </style>
 </head>
 <body>
@@ -162,9 +163,10 @@ img.ic { vertical-align: middle; margin: 0 6px; border-radius: 4px; }
     <li>Select the geometry and press <b>Ctrl + D</b> to duplicate it.</li>
     <li>Rename the duplicate with the <code>UCX_</code> prefix.</li>
     <li>Assign it a different material, so you can see whether you are editing the UCX or the static mesh.</li>
-    <li>Middle mouse + drag it onto the mesh to parent it.</li>
+    <li>Middle mouse + drag it onto the mesh to parent it.
+      <figure class="shot"><img src="images/image9.png" alt="UCX_pCube1 parented under pCube1 in the Outliner" width="149"></figure></li>
   </ol>
-  <figure class="shot"><img src="images/image9.png" alt="UCX_pCube1 parented under pCube1 in the Outliner" width="149"></figure>
+  <figure class="shot"><video src="images/image27.mp4" poster="images/image27.jpg" width="555" autoplay loop muted playsinline aria-label="Duplicating a mesh and parenting it as a UCX"></video></figure>
   <div class="tw"><table>
     <tr><th>Rule</th><th>Detail</th></tr>
     <tr><td class="k">Name</td><td><code>UCX_[MeshName]</code>, or <code>UCX_[MeshName]_[Number]</code> for multiple convex hulls. A mesh named <code>Door</code> has the collision <code>UCX_Door</code>.</td></tr>
@@ -172,7 +174,6 @@ img.ic { vertical-align: middle; margin: 0 6px; border-radius: 4px; }
     <tr><td class="k">Shape</td><td>The mesh must be convex. Concave shapes fail. See <a href="faq-concave-convex.html">Concave vs convex</a>.</td></tr>
     <tr><td class="k">Parenting</td><td>The UCX does not need to be a child of the static mesh to work.</td></tr>
   </table></div>
-  <figure class="shot"><video src="images/image27.mp4" poster="images/image27.jpg" width="555" autoplay loop muted playsinline aria-label="Duplicating a mesh and parenting it as a UCX"></video></figure>
 </section>
 
 </main>

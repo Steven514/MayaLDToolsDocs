@@ -86,6 +86,7 @@ nav .links > a[aria-current] { color: var(--accent); font-weight: 600; }
 figure.shot video { display: block; max-width: 100%; height: auto; border: 1px solid var(--line); border-radius: 6px; }
 .eq { font-family: var(--f-mono); font-size: 14px; background: var(--code-bg); border-radius: 4px; padding: 7px 10px; margin: 6px 0 8px; max-width: 72ch; overflow-x: auto; white-space: nowrap; }
 img.ic { vertical-align: middle; margin: 0 6px; border-radius: 4px; }
+ol.steps > li .note { margin: 10px 0 2px; }
 </style>
 </head>
 <body>
@@ -158,35 +159,37 @@ img.ic { vertical-align: middle; margin: 0 6px; border-radius: 4px; }
 <section id="import">
   <h2>Import a static mesh</h2>
   <ol class="steps">
-    <li>In your Unreal project, select the folder that holds the static meshes for your level blockout.</li>
-    <li>Click <b>Import</b>.</li>
-    <li>Locate the folder you exported the FBX to from Maya, select the file and click <b>Open</b>.</li>
-    <li>Check that the import uses the <b>Assets</b> pipeline stack preset. It is the default.</li>
-    <li>In the <b>Materials</b> tab, choose whether to import the materials created in Maya. For LD, this is usually off.</li>
-    <li>In the <b>Textures</b> tab, choose whether to import the textures created in Maya. For LD, this is usually off.</li>
-    <li>In the <b>Static Meshes</b> tab, turn off <code>Recompute Normals</code> and <code>Recompute Tangents</code>.</li>
+    <li>In your Unreal project, select the folder that holds the static meshes for your level blockout.
+      <figure class="shot"><img src="images/image10.png" alt="Blockout static mesh folder selected in the Content Browser" width="588"></figure></li>
+    <li>Click <b>Import</b>.
+      <figure class="shot"><img src="images/image19.png" alt="Import button" width="585"></figure></li>
+    <li>Locate the folder you exported the FBX to from Maya, select the file and click <b>Open</b>.
+      <figure class="shot"><img src="images/image39.png" alt="FBX file selected in the file window" width="635"></figure></li>
+    <li>Check that the import uses the <b>Assets</b> pipeline stack preset. It is the default.
+      <figure class="shot"><img src="images/image23.png" alt="Import window with the Assets pipeline stack preset" width="760"></figure>
+      <div class="note"><b>Note:</b> In the import window, bars highlighted in yellow are conditional settings and bars in red are required settings.</div>
+      <div class="note"><b>Warning:</b> If the Assets pipeline stack preset is not the default and you can't see it, the export or import was done differently than shown, and the project sees the file as a scene object instead of an asset object.</div></li>
+    <li>In the <b>Materials</b> tab, choose whether to import the materials created in Maya. For LD, this is usually off.
+      <figure class="shot"><img src="images/image65.png" alt="Materials tab" width="760"></figure></li>
+    <li>In the <b>Textures</b> tab, choose whether to import the textures created in Maya. For LD, this is usually off.
+      <figure class="shot"><img src="images/image29.png" alt="Textures tab" width="760"></figure></li>
+    <li>In the <b>Static Meshes</b> tab, turn off <code>Recompute Normals</code> and <code>Recompute Tangents</code>.
+      <figure class="shot"><img src="images/image81.png" alt="Static Meshes tab with Recompute Normals and Recompute Tangents off" width="760"></figure></li>
     <li>In the <b>Static Meshes</b> tab, set <code>Combine Static Meshes</code>:
       <ul>
         <li>On: a collection of static meshes imports as a single piece, such as <code>SM_Room_A</code> made from floors, walls and ceiling pieces. For LD, this is usually on.</li>
         <li>Off: each static mesh from Maya imports as its own static mesh.</li>
-      </ul>
-    </li>
-    <li>Set <code>Fallback Collision Type</code> to <code>None</code>.</li>
-    <li><a href="unreal-preview.html">Preview</a> the import.</li>
-    <li>Click <b>Import</b>.</li>
-    <li>Do a rub test: play the game and walk into the walls and floors to make sure the collisions work.</li>
+      </ul></li>
+    <li>Set <code>Fallback Collision Type</code> to <code>None</code>.
+      <figure class="shot"><img src="images/image48.png" alt="Combine Static Meshes and Fallback Collision Type" width="760"></figure>
+      <div class="note"><b>Note:</b> With <code>Fallback Collision Type</code> set to <code>None</code>, Unreal does not create its own collision when the UCX fails, so you fall through the mesh. A UCX usually fails when it isn't named after its parent or when it is a concave shape. Test the level and fix it when this happens.</div></li>
+    <li><a href="unreal-preview.html">Preview</a> the import.
+      <figure class="shot"><img src="images/image20.png" alt="Preview button on the import window" width="760"></figure></li>
+    <li>Click <b>Import</b>.
+      <figure class="shot"><img src="images/image15.png" alt="Import button on the import window" width="760"></figure></li>
+    <li>Do a rub test: play the game and walk into the walls and floors to make sure the collisions work.
+      <figure class="shot"><img src="images/image92.png" alt="Rub test against the imported walls" width="465"></figure></li>
   </ol>
-  <div class="shots"><figure class="shot"><img src="images/image10.png" alt="Blockout static mesh folder selected in the Content Browser" width="588"></figure><figure class="shot"><img src="images/image19.png" alt="Import button" width="585"></figure></div>
-  <figure class="shot"><img src="images/image39.png" alt="FBX file selected in the file window" width="635"></figure>
-  <figure class="shot"><img src="images/image23.png" alt="Import window with the Assets pipeline stack preset" width="760"></figure>
-  <div class="note"><b>Note:</b> In the import window, bars highlighted in yellow are conditional settings and bars in red are required settings.</div>
-  <div class="note"><b>Warning:</b> If the Assets pipeline stack preset is not the default and you can't see it, the export or import was done differently than shown, and the project sees the file as a scene object instead of an asset object.</div>
-  <div class="shots"><figure class="shot"><img src="images/image65.png" alt="Materials tab" width="760"></figure><figure class="shot"><img src="images/image29.png" alt="Textures tab" width="760"></figure></div>
-  <figure class="shot"><img src="images/image81.png" alt="Static Meshes tab with Recompute Normals and Recompute Tangents off" width="760"></figure>
-  <figure class="shot"><img src="images/image48.png" alt="Combine Static Meshes and Fallback Collision Type" width="760"></figure>
-  <div class="note"><b>Note:</b> With <code>Fallback Collision Type</code> set to <code>None</code>, Unreal does not create its own collision when the UCX fails, so you fall through the mesh. A UCX usually fails when it isn't named after its parent or when it is a concave shape. Test the level and fix it when this happens.</div>
-  <figure class="shot"><img src="images/image15.png" alt="Import button on the import window" width="760"></figure>
-  <figure class="shot"><img src="images/image92.png" alt="Rub test against the imported walls" width="465"></figure>
 </section>
 
 </main>

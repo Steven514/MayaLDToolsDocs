@@ -86,6 +86,7 @@ nav .links > a[aria-current] { color: var(--accent); font-weight: 600; }
 figure.shot video { display: block; max-width: 100%; height: auto; border: 1px solid var(--line); border-radius: 6px; }
 .eq { font-family: var(--f-mono); font-size: 14px; background: var(--code-bg); border-radius: 4px; padding: 7px 10px; margin: 6px 0 8px; max-width: 72ch; overflow-x: auto; white-space: nowrap; }
 img.ic { vertical-align: middle; margin: 0 6px; border-radius: 4px; }
+ol.steps > li .note { margin: 10px 0 2px; }
 </style>
 </head>
 <body>
@@ -160,30 +161,34 @@ img.ic { vertical-align: middle; margin: 0 6px; border-radius: 4px; }
   <ol class="steps">
     <li>Make sure the <a href="ucx-create.html">UCXs</a> are set up and named properly.</li>
     <li>Make sure the pivot point is set properly.</li>
-    <li>Select the object to export.</li>
-    <li>Click <b>File</b>, then <b>Game Exporter</b>.</li>
-    <li>Set <b>Export Selection</b>.</li>
+    <li>Select the object to export.
+      <figure class="shot"><img src="images/image73.png" alt="Object selected for export" width="292"></figure></li>
+    <li>Click <b>File</b>, then <b>Game Exporter</b>.
+      <figure class="shot"><img src="images/image11.png" alt="Game Exporter in the File menu" width="234"></figure></li>
+    <li>Set <b>Export Selection</b>.
+      <figure class="shot"><img src="images/image37.png" alt="Export Selection" width="277"></figure></li>
     <li>Set <code>Move to Origin</code>:
       <ul>
         <li>Off: for a container piece of level geometry, to keep its offset relative to the other sections of the level. Use Off when blocking out a level in Maya.</li>
         <li>On: for a single static mesh that is not placed directly into the world.</li>
       </ul>
-    </li>
-    <li>In the Geometry section, turn on <code>Smoothing Groups</code> and <code>Smooth Mesh</code>. Turn everything else off.</li>
+      <figure class="shot"><img src="images/image1.png" alt="Move to Origin" width="108"></figure></li>
+    <li>In the Geometry section, turn on <code>Smoothing Groups</code> and <code>Smooth Mesh</code>. Turn everything else off.
+      <figure class="shot"><img src="images/image96.png" alt="Geometry section with Smoothing Groups and Smooth Mesh on" width="268"></figure></li>
     <li>Set <code>Up Axis</code> to the engine's up axis:
       <ul>
         <li>Unreal: <code>Z</code></li>
         <li>Unity: <code>Y</code></li>
       </ul>
-    </li>
-    <li>Set the path to export to.</li>
-    <li>Name the mesh. Static meshes are prefixed with <code>SM_</code>.</li>
-    <li>Click <b>Export</b>.</li>
+      <figure class="shot"><img src="images/image51.png" alt="Up Axis" width="124"></figure></li>
+    <li>Set the path to export to.
+      <figure class="shot"><img src="images/image101.png" alt="Export path" width="310"></figure>
+      <div class="note"><b>Warning:</b> For an asset that doesn't already exist in the project, do not set the path inside your game project. Unreal can treat it as a scene import instead of an asset import. Choose a directory outside the project.</div></li>
+    <li>Name the mesh. Static meshes are prefixed with <code>SM_</code>.
+      <figure class="shot"><img src="images/image18.png" alt="Mesh name with the SM_ prefix" width="301"></figure></li>
+    <li>Click <b>Export</b>.
+      <figure class="shot"><img src="images/image57.png" alt="Export button" width="219"></figure></li>
   </ol>
-  <div class="note"><b>Warning:</b> For an asset that doesn't already exist in the project, do not set the path inside your game project. Unreal can treat it as a scene import instead of an asset import. Choose a directory outside the project.</div>
-  <div class="shots"><figure class="shot"><img src="images/image73.png" alt="Object selected for export" width="292"></figure><figure class="shot"><img src="images/image11.png" alt="Game Exporter in the File menu" width="234"></figure></div>
-  <div class="shots"><figure class="shot"><img src="images/image37.png" alt="Export Selection" width="277"></figure><figure class="shot"><img src="images/image1.png" alt="Move to Origin" width="108"></figure><figure class="shot"><img src="images/image96.png" alt="Geometry section with Smoothing Groups and Smooth Mesh on" width="268"></figure></div>
-  <div class="shots"><figure class="shot"><img src="images/image51.png" alt="Up Axis" width="124"></figure><figure class="shot"><img src="images/image101.png" alt="Export path" width="310"></figure><figure class="shot"><img src="images/image18.png" alt="Mesh name with the SM_ prefix" width="301"></figure><figure class="shot"><img src="images/image57.png" alt="Export button" width="219"></figure></div>
   <figure class="shot"><video src="images/image52.mp4" poster="images/image52.jpg" width="760" autoplay loop muted playsinline aria-label="Exporting a static mesh with the Game Exporter"></video></figure>
 </section>
 

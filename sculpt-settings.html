@@ -86,6 +86,7 @@ nav .links > a[aria-current] { color: var(--accent); font-weight: 600; }
 figure.shot video { display: block; max-width: 100%; height: auto; border: 1px solid var(--line); border-radius: 6px; }
 .eq { font-family: var(--f-mono); font-size: 14px; background: var(--code-bg); border-radius: 4px; padding: 7px 10px; margin: 6px 0 8px; max-width: 72ch; overflow-x: auto; white-space: nowrap; }
 img.ic { vertical-align: middle; margin: 0 6px; border-radius: 4px; }
+ol.steps > li .note { margin: 10px 0 2px; }
 </style>
 </head>
 <body>
@@ -158,14 +159,15 @@ img.ic { vertical-align: middle; margin: 0 6px; border-radius: 4px; }
 <section id="settings">
   <h2>Sculpting tool settings</h2>
   <ol class="steps">
-    <li>Select the object to sculpt.</li>
-    <li>Change the shelf to <b>Sculpting</b>.</li>
-    <li>Double click the sculpting option on the left side of the bar to open the tool settings. If there is no button there, click any sculpting shelf button to make it appear.</li>
-    <li>Set the size and strength of the brush.</li>
+    <li>Select the object to sculpt.
+      <figure class="shot"><img src="images/image50.png" alt="Object selected for sculpting" width="735"></figure></li>
+    <li>Change the shelf to <b>Sculpting</b>.
+      <figure class="shot"><img src="images/image12.png" alt="Sculpting shelf tab" width="678"></figure></li>
+    <li>Double click the sculpting option on the left side of the bar to open the tool settings. If there is no button there, click any sculpting shelf button to make it appear.
+      <figure class="shot"><img src="images/image32.png" alt="Sculpting option on the left side of the bar" width="343"></figure></li>
+    <li>Set the size and strength of the brush.
+      <figure class="shot"><img src="images/image13.png" alt="Sculpting tool settings with brush size, strength and direction" width="499"></figure></li>
   </ol>
-  <figure class="shot"><img src="images/image50.png" alt="Object selected for sculpting" width="735"></figure>
-  <div class="shots"><figure class="shot"><img src="images/image12.png" alt="Sculpting shelf tab" width="678"></figure><figure class="shot"><img src="images/image32.png" alt="Sculpting option on the left side of the bar" width="343"></figure></div>
-  <figure class="shot"><img src="images/image13.png" alt="Sculpting tool settings with brush size, strength and direction" width="499"></figure>
   <div class="note"><b>Warning:</b> For a landscape that will be exported as a heightmap for the engine's landscape, set the direction to <code>Y</code>. Engine landscapes only push and pull along 1 axis.</div>
 </section>
 
